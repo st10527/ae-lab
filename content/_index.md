@@ -56,7 +56,7 @@ sections:
       items:
         - statistic: "26"
           description: Publications
-          sub_metric: 21 Published · 2 To Appear · 3 Under Review
+          sub_metric: 23 Published · 3 Under Review
           icon: hero/document-text
         - statistic: "4"
           description: Journal Articles
