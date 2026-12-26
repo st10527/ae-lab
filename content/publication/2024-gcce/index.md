@@ -17,7 +17,7 @@ publishDate: "2024-10-29T00:00:00Z"
 
 publication_types: ["paper-conference"]
 
-publication: "*Proceedings of IEEE 13th Global Conference on Consumer Electronics (IEEE GCCE 2024)*, Kokura, Japan"
+publication: "*Proceedings of IEEE 13th Global Conference on Consumer Electronics (IEEE GCCE 2024)*, Kokura, Japan, Oct. 29–Nov. 1, 2024, pp. 502–503"
 publication_short: "IEEE GCCE 2024"
 
 abstract: "Road safety is a critical concern in urban environments. This paper presents a deep learning-based risk prediction system that leverages urban sensing data to enhance consumer driving safety. We collect real-time data from various sensors including cameras, GPS, and vehicle telematics to identify potential hazards. A deep neural network model is trained to predict accident risk levels based on environmental factors, traffic conditions, and driver behavior patterns. The system provides early warnings to drivers, enabling them to take preventive actions and avoid dangerous situations."

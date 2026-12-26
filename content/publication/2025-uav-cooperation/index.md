@@ -78,7 +78,7 @@ A practical algorithm that determines:
 
 **Journal Ranking**: Q1 in both Engineering, Electrical & Electronic and Telecommunications  
 **Index**: ESCI (Emerging Sources Citation Index)  
-**Publication Status**: Early Access Article (December 24, 2025)
+**Publication Details**: Vol. 7, pp. 20–39, 2026 (Early Access: Dec. 24, 2025)
 
 ## Applications
 

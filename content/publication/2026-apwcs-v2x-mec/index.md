@@ -15,7 +15,7 @@ publishDate: "2026-08-12T00:00:00Z"
 
 publication_types: ["paper-conference"]
 
-publication: "*Proceedings of 2026 IEEE VTS Asia Pacific Wireless Communications Symposium (IEEE VTS APWCS 2026)*, Seoul, Korea, August 12-14, 2026"
+publication: "*Proceedings of 2026 IEEE VTS Asia Pacific Wireless Communications Symposium (IEEE VTS APWCS 2026)*, Seoul, Korea, Aug. 12–14, 2026, pp. 353–356"
 publication_short: "IEEE APWCS 2026"
 
 abstract: "Integrating Vehicle-to-Everything (V2X) communications with Multi-Access Edge Computing (MEC) enables vehicles to offload computation-intensive tasks to edge servers. However, in dynamic vehicular environments, direct links are often obstructed or degraded by mobility and distance, necessitating multi-hop relay selection. This paper investigates the delay-energy tradeoff in multi-hop V2X-MEC networks and proposes an Actor-Critic deep reinforcement learning framework for adaptive relay selection and task offloading. The proposed scheme dynamically adapts to non-stationary vehicular topologies and wireless channel variations to jointly minimize service latency and energy consumption."
