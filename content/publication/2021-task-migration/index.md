@@ -2,8 +2,12 @@
 title: "Intelligent Task Migration with Deep Q-Learning in Multi-Access Edge Computing"
 authors:
   - Sheng-Zhi Huang
+  - Kun-Yu Lin
   - Chih-Lin Hu
-  - Kuo-You Lin
+author_notes:
+  - ""
+  - ""
+  - "Corresponding Author"
 date: "2021-01-01"
 
 hugoblox:
