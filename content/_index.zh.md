@@ -66,13 +66,13 @@ sections:
     content:
       title: ""
       items:
-        - statistic: "26"
+        - statistic: "27"
           description: 著作發表
-          sub_metric: 23 篇已發表 · 3 篇審查中
+          sub_metric: 24 篇已發表／錄取 · 3 篇審查中
           icon: hero/document-text
-        - statistic: "4"
+        - statistic: "5"
           description: 期刊論文
-          sub_metric: IEEE OJ-COMS · IEEE Access · IET
+          sub_metric: IEEE OJ-COMS · IEEE Access · IET · IJWGS
           icon: hero/book-open
         - statistic: "2"
           description: 發明專利
@@ -132,7 +132,7 @@ sections:
       count: 3
       archive:
         enable: true
-        text: 檢視全部著作發表 (26) →
+        text: 檢視全部著作發表 (27) →
         link: publication/
     design:
       view: card

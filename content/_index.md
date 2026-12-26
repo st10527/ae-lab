@@ -54,13 +54,13 @@ sections:
     content:
       title: ""
       items:
-        - statistic: "26"
+        - statistic: "27"
           description: Publications
-          sub_metric: 23 Published · 3 Under Review
+          sub_metric: 24 Published / Accepted · 3 Under Review
           icon: hero/document-text
-        - statistic: "4"
+        - statistic: "5"
           description: Journal Articles
-          sub_metric: IEEE OJ-COMS · IEEE Access · IET
+          sub_metric: IEEE OJ-COMS · IEEE Access · IET · IJWGS
           icon: hero/book-open
         - statistic: "2"
           description: Patents
@@ -120,7 +120,7 @@ sections:
       count: 3
       archive:
         enable: true
-        text: All publications (26) →
+        text: All publications (27) →
         link: publication/
     design:
       view: card
