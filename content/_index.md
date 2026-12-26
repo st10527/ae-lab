@@ -159,14 +159,12 @@ sections:
         | 2025 | Technical Program Co-Chair & Session Chair | International Workshop on Mobile IoT (MIoT 2025), IEEE Ubi-Media 2025, Bangkok, Thailand |
         | 2022 | Conference Registration Chair | IEEE World Congress on Services (IEEE SERVICES 2022), Barcelona, Spain |
 
-        #### Peer Review Services (Journal & Conference Reviewer)
+        #### Peer Review Services
 
-        | Type | Venue / Publisher |
-        |:---:|:---|
-        | **Journal Reviewer** | *IEEE Transactions on Wireless Communications (IEEE TWC)* |
-        | **Journal Reviewer** | *Arrays* (Elsevier) |
-        | **Journal Reviewer** | *Journal of Applied Science and Engineering (JASE)* |
-        | **Conference Reviewer** | *IEEE Vehicular Technology Conference (IEEE VTC Spring)* |
+        | Year | Type | Venues |
+        |:---:|:---|:---|
+        | 2026 | **Journals** | *IEEE Transactions on Communications (IEEE TCOM)* · *Computer Networks* (Elsevier) · *Arrays* (Elsevier) · *Journal of Applied Science and Engineering (JASE)* |
+        | 2026 | **Conferences** | *IEEE VTC Spring* |
 
         </div>
     design:

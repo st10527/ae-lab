@@ -171,14 +171,12 @@ sections:
         | 2025 | 技術議程共同主席 & 會議主席 (Co-Chair & Session Chair) | International Workshop on Mobile IoT (MIoT 2025), IEEE Ubi-Media 2025, 泰國曼谷 |
         | 2022 | 會議註冊主席 (Conference Registration Chair) | IEEE World Congress on Services (IEEE SERVICES 2022), 西班牙巴塞隆納 |
 
-        #### 國際頂級期刊與會議審查委員 (Peer Review Services)
+        #### 國際期刊與會議審查 (Peer Review Services)
 
-        | 審查類型 | 期刊 / 會議名稱 |
-        |:---:|:---|
-        | **期刊審查 (Journal Reviewer)** | *IEEE Transactions on Wireless Communications (IEEE TWC)*（IEEE 通訊學會旗艦頂級期刊） |
-        | **期刊審查 (Journal Reviewer)** | *Arrays* (Elsevier) |
-        | **期刊審查 (Journal Reviewer)** | *Journal of Applied Science and Engineering (JASE)* |
-        | **會議審查 (Conference Reviewer)** | *IEEE Vehicular Technology Conference (IEEE VTC Spring)*（IEEE 車載科技學會旗艦會議） |
+        | 年度 | 類別 | 期刊 / 會議名稱 |
+        |:---:|:---|:---|
+        | 2026 | **國際期刊** | *IEEE Transactions on Communications (IEEE TCOM)* · *Computer Networks* (Elsevier) · *Arrays* (Elsevier) · *Journal of Applied Science and Engineering (JASE)* |
+        | 2026 | **國際會議** | *IEEE VTC Spring* |
 
         </div>
     design:
